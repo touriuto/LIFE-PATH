@@ -112,7 +112,7 @@ Phase 0では環境変数は不要です。将来のバックエンド、ラン�
 - `fix/<issue-number>-<name>`: 修正
 - `docs/<issue-number>-<name>`: 文書
 
-この作業環境ではGitHubリモートが未設定のため、IssueとPRは `docs/issues/` と `docs/pr/` にドラフトとして作成しています。
+GitHub Issueは `touriuto/LIFE-PATH` に作成済みです。ローカルの初期Issue本文は `docs/issues/`、Phase 0 PR本文は `docs/pr/` に記録しています。
 
 ## 現在の進捗
 
@@ -122,7 +122,7 @@ Phase 0では環境変数は不要です。将来のバックエンド、ラン�
 ## 既知の問題
 
 - Godot本体はこのPCのPATH上にありません。検証では公式配布のGodot 4.7 Windows版を一時フォルダへ取得し、ヘッドレス起動を確認しました。
-- GitHubリモートが未設定のため、実際のIssue/PR作成は未実施です。
+- グラフィカルな起動画面スクリーンショットは未取得です。
 - エクスポートプリセットはPhase 1以降で追加します。
 
 ## ライセンス

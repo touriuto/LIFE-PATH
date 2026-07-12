@@ -41,14 +41,13 @@ Graphical screenshot is still pending. This environment verified the boot scene 
 
 ## Unresolved Items
 
-- GitHubリモート未設定のため、実Issue/PRは未作成。
 - Graphical editor launch and screenshot capture are pending.
 - Export presetsはPhase 1以降で追加。
 
 ## Related Issues
 
-- EPIC-000
-- ISSUE-001
+- #1
+- #2
 
 ## Breaking Changes
 

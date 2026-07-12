@@ -27,9 +27,11 @@ Godot and Unity were not found on PATH in this Windows environment. For verifica
 
 `feature/000-phase-0-repository-foundation`
 
-## GitHub Limitation
+## GitHub Status
 
-Because no GitHub remote is configured and the GitHub CLI is unavailable, actual GitHub Issues and Pull Request creation could not be completed from this workspace. Issue and PR drafts are stored under `docs/issues/` and `docs/pr/`.
+Remote repository: `https://github.com/touriuto/LIFE-PATH.git`
+
+GitHub CLI is unavailable in this workspace, but the GitHub connector and local Git credential flow were available. The Phase 0 branch was pushed and initial issues were created on GitHub.
 
 ## Phase 0 Verification
 
