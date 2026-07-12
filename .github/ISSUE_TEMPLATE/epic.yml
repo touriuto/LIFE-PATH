@@ -1,0 +1,61 @@
+name: Epic
+description: Large feature or phase-level tracking issue
+title: "[Epic]: "
+labels: ["epic"]
+body:
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+      description: What outcome should this epic achieve?
+    validations:
+      required: true
+  - type: textarea
+    id: implementation
+    attributes:
+      label: Implementation
+      description: Major work items and expected deliverables.
+    validations:
+      required: true
+  - type: textarea
+    id: out_of_scope
+    attributes:
+      label: Out of Scope
+      description: What should not be included?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: Conditions required to close this epic.
+    validations:
+      required: true
+  - type: textarea
+    id: tests
+    attributes:
+      label: Test Items
+      description: Automated and manual tests needed.
+    validations:
+      required: true
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Related or blocking issues.
+    validations:
+      required: false
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks
+      description: Technical, design, schedule, security, or copyright risks.
+    validations:
+      required: true
+  - type: textarea
+    id: assumptions
+    attributes:
+      label: Assumptions
+      description: Reasonable assumptions made to keep work moving.
+    validations:
+      required: false

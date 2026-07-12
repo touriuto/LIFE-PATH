@@ -1,0 +1,26 @@
+; Engine configuration file.
+; Edit with care: this file is read by Godot.
+
+config_version=5
+
+[application]
+
+config/name="Original Life Board Game MVP"
+config/description="Phase 0 boot project for an original competitive life board game."
+run/main_scene="res://scenes/Main.tscn"
+config/features=PackedStringArray("4.7")
+config/icon="res://icon.svg"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/mode=0
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=6
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"

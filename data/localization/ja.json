@@ -1,0 +1,9 @@
+{
+  "ui.title": "オリジナル人生ボードゲーム MVP",
+  "ui.phase0.subtitle": "Phase 0: リポジトリ基盤と最小起動画面",
+  "ui.phase0.start_button": "起動確認",
+  "ui.phase0.status": "Godotプロジェクトの最小画面を表示しています。",
+  "ui.phase0.ready": "Phase 0の起動確認ができました。",
+  "dice.balanced.name": "バランスダイス",
+  "map.prototype.name": "プロトタイプ確認用マップ"
+}

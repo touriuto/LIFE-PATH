@@ -1,0 +1,56 @@
+{
+  "id": "prototype_map",
+  "displayNameKey": "map.prototype.name",
+  "phase": "phase0-structure-only",
+  "notes": "Phase 0 only defines a tiny structure sample. The 100+ space board is planned for Phase 2.",
+  "spaces": [
+    {
+      "id": "space_001_start",
+      "number": 1,
+      "section": "student_preparation",
+      "shortName": "START",
+      "trigger": "on_stop",
+      "eventType": "system"
+    },
+    {
+      "id": "space_002_learning",
+      "number": 2,
+      "section": "student_preparation",
+      "shortName": "LEARN",
+      "trigger": "on_stop",
+      "eventType": "parameter"
+    },
+    {
+      "id": "space_003_card",
+      "number": 3,
+      "section": "student_preparation",
+      "shortName": "CARD",
+      "trigger": "on_stop",
+      "eventType": "card"
+    },
+    {
+      "id": "space_004_payday_pass",
+      "number": 4,
+      "section": "young_worker",
+      "shortName": "PAY",
+      "trigger": "on_pass",
+      "eventType": "income"
+    },
+    {
+      "id": "space_005_market",
+      "number": 5,
+      "section": "asset_growth",
+      "shortName": "MKT",
+      "trigger": "on_stop",
+      "eventType": "asset"
+    },
+    {
+      "id": "space_006_goal",
+      "number": 6,
+      "section": "final_settlement",
+      "shortName": "GOAL",
+      "trigger": "on_stop_or_pass",
+      "eventType": "goal"
+    }
+  ]
+}
