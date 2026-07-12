@@ -1,0 +1,13 @@
+{
+  "id": "balanced",
+  "displayNameKey": "dice.balanced.name",
+  "description": "Phase 0 validation sample. All faces are standard 1 to 6.",
+  "faces": [
+    { "value": 1, "probability": 16 },
+    { "value": 2, "probability": 17 },
+    { "value": 3, "probability": 17 },
+    { "value": 4, "probability": 17 },
+    { "value": 5, "probability": 17 },
+    { "value": 6, "probability": 16 }
+  ]
+}

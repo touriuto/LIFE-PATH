@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="256" viewBox="0 0 512 256" role="img" aria-label="Placeholder board markers">
+  <rect width="512" height="256" fill="#0f172a"/>
+  <g fill="none" stroke-width="8">
+    <path d="M40 180 C120 56 218 56 288 132 C340 188 408 188 472 76" stroke="#2ec4b6"/>
+    <path d="M40 200 C140 92 226 108 292 164 C356 220 414 184 472 112" stroke="#ffbf69" opacity="0.75"/>
+  </g>
+  <g>
+    <circle cx="72" cy="160" r="18" fill="#ffffff"/>
+    <circle cx="156" cy="82" r="18" fill="#ff6b6b"/>
+    <circle cx="248" cy="102" r="18" fill="#2ec4b6"/>
+    <circle cx="336" cy="174" r="18" fill="#ffbf69"/>
+    <circle cx="444" cy="108" r="18" fill="#ffffff"/>
+  </g>
+</svg>

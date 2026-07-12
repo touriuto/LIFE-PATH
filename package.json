@@ -1,0 +1,16 @@
+{
+  "name": "original-life-board-game-mvp",
+  "version": "0.0.0-phase0",
+  "private": true,
+  "description": "Phase 0 foundation for an original life board game MVP built with Godot.",
+  "type": "module",
+  "scripts": {
+    "validate:project": "node scripts/validate-project.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "ci": "npm run validate:project && npm run validate:data && npm test"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

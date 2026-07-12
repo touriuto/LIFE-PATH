@@ -1,0 +1,36 @@
+# Godot
+.godot/
+.import/
+export_presets.cfg
+*.translation
+
+# Godot exports and builds
+builds/
+exports/
+*.apk
+*.aab
+*.ipa
+*.exe
+*.dmg
+*.app/
+
+# Node
+node_modules/
+npm-debug.log*
+coverage/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
